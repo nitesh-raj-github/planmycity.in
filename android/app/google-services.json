@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "343644432630",
+    "project_id": "planmycity-8e810",
+    "storage_bucket": "planmycity-8e810.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343644432630:android:cc10d1cd586b3d433b64d7",
+        "android_client_info": {
+          "package_name": "com.planmycity.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-4Y2RPjqN0VYOhvjxhW7k0PAIef0_oYs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
